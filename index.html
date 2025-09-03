@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>5G Connectivity Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <h1>📶 5G Connectivity Dashboard</h1>
+    
+    <div class="card-container">
+      <div class="card">
+        <h2>Signal Strength</h2>
+        <div class="signal-bar" id="signalBar"></div>
+        <p id="signalValue">-- dBm</p>
+      </div>
+
+      <div class="card">
+        <h2>Download Speed</h2>
+        <p id="downloadSpeed">-- Mbps</p>
+      </div>
+
+      <div class="card">
+        <h2>Upload Speed</h2>
+        <p id="uploadSpeed">-- Mbps</p>
+      </div>
+
+      <div class="card">
+        <h2>Connected Devices</h2>
+        <p id="deviceCount">--</p>
+      </div>
+
+      <div class="card">
+        <h2>Network Status</h2>
+        <p id="networkStatus">Checking...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
